@@ -12,24 +12,28 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="img/icono.png">
 <style>
-  :root { --bg: #F7F2E8; --card: #FCFAF4; --text: #2C3A2B; --muted: #5B6A57; --accent: #3D6B40; --accent-ink: #FFFFFF; --title: #2B4D2E; --line: #E3DCCB; --soft: #DCE8D2; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #131A14; --card: #1B241C; --text: #E9EFE3; --muted: #C3CEBB; --accent: #9CCB95; --accent-ink: #132015; --title: #9CCB95; --line: #2C382D; --soft: #24331F; } }
+  :root { --bg: #F7F2E8; --card: #FCFAF4; --text: #2C3A2B; --muted: #5B6A57; --accent: #3D6B40; --accent-ink: #FFFFFF; --title: #2B4D2E; --line: #E3DCCB; --soft: #DCE8D2; --warn: #FFF3D6; --warn-line: #E8D49A; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #131A14; --card: #1B241C; --text: #E9EFE3; --muted: #C3CEBB; --accent: #9CCB95; --accent-ink: #132015; --title: #9CCB95; --line: #2C382D; --soft: #24331F; --warn: #3A321C; --warn-line: #5C4F31; } }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  main { max-width: 720px; margin: 0 auto; padding: 28px 16px 64px; }
   h1, h2 { font-family: Georgia, serif; font-weight: 600; color: var(--title); }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 16px 0 8px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 14px 0 8px; }
   h2 { font-size: 1.3rem; margin: 2.2rem 0 0.6rem; }
   a { color: var(--accent); }
   .hero { text-align: center; }
-  .hero img { width: 96px; height: 96px; border-radius: 22px; }
-  .lead { font-size: 1.1rem; color: var(--muted); margin: 0 auto; max-width: 560px; }
+  .hero img { width: 88px; height: 88px; border-radius: 20px; }
+  .lead { font-size: 1.1rem; color: var(--muted); margin: 0 auto; max-width: 540px; }
+  .cta { display: inline-block; margin: 20px 0 6px; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 700; font-size: 1.15rem; padding: 14px 30px; border-radius: 999px; }
+  .tags { color: var(--muted); font-size: 0.95rem; margin: 0; }
   .shots { display: flex; gap: 12px; justify-content: center; margin: 24px 0 8px; }
-  .shots img { width: 30%; max-width: 180px; border-radius: 14px; border: 1px solid var(--line); }
+  .shots img { width: 30%; max-width: 170px; border-radius: 14px; border: 1px solid var(--line); }
   ul { padding-left: 1.2rem; }
   li { margin: 0.35rem 0; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; }
   .gift { background: var(--soft); border-color: transparent; }
+  .warn { background: var(--warn); border-color: var(--warn-line); display: none; }
   .step { display: flex; gap: 14px; align-items: flex-start; }
   .num { flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; display: grid; place-items: center; }
   .step h3 { margin: 2px 0 4px; font-size: 1.05rem; }
@@ -44,7 +48,9 @@
 <div class="hero">
   <img src="img/icono.png" alt="Ícono de 68 Segundos">
   <h1>Prueba 68 Segundos antes que nadie</h1>
-  <p class="lead">Una práctica breve para sentirte un poco mejor, varias veces al día: respiras con una voz que te guía e imaginas una escena agradable durante 68 segundos.</p>
+  <p class="lead">Respiras con una voz que te guía e imaginas una escena agradable durante 68 segundos. Una práctica breve para sentirte mejor, varias veces al día.</p>
+  <a class="cta" href="#unirte">Quiero probarla gratis</a>
+  <p class="tags">Gratis · Android · Te unes en 2 minutos</p>
 </div>
 
 <div class="shots">
@@ -53,29 +59,19 @@
   <img src="img/03-escena.jpg" alt="Una escena para imaginar">
 </div>
 
-<p>Antes de publicarla, Google Play pide que un grupo de personas la pruebe durante 14 días. Si te interesa la visualización o la ley de atracción y tienes un teléfono Android, me ayudarías mucho.</p>
+<h2 id="unirte">Cómo unirte, en 3 pasos</h2>
+<p class="note">Usa la misma cuenta de Gmail que tienes en Google Play en tu teléfono.</p>
 
-<h2>Qué te pido</h2>
-<ul>
-  <li>Un teléfono <strong>Android</strong> con Google Play (no funciona en iPhone).</li>
-  <li>Una cuenta de <strong>Gmail</strong>: la misma que usas en Google Play en tu teléfono.</li>
-  <li>Tener la app instalada y usarla durante <strong>14 días seguidos</strong>, aunque sea una sesión al día. No la desinstales antes.</li>
-  <li>Si quieres, contarme qué te pareció. Cualquier comentario sirve.</li>
-</ul>
-
-<div class="card gift">
-  <strong>Lo que recibes:</strong> la app es gratis. Al completar los 14 días, escríbeme y te regalo un código para la <strong>mejora completa</strong>: 60 escenas más, Mis escenas, seis respiraciones más, el Reto de 21 Días y metas de hasta 16 sesiones al día.
+<div class="card warn" id="inapp">
+  <strong>Estás viendo esto dentro de Facebook o Instagram.</strong> Para que Google te reconozca, ábrela en Chrome: toca los <strong>tres puntos ⋮</strong> arriba a la derecha y elige <strong>“Abrir en Chrome”</strong> (o “Abrir en el navegador”).
 </div>
-
-<h2>Cómo unirte, en 3 pasos</h2>
-<p class="note">Hazlo desde tu teléfono o tu computador, con la misma cuenta de Gmail en los tres pasos.</p>
 
 <div class="card step">
   <div class="num">1</div>
   <div>
-    <h3>Únete al grupo de probadores</h3>
-    <p>Aprieta “Unirse al grupo”. Es solo para darte acceso: no recibirás correos de otros miembros y nadie más ve tu dirección.</p>
-    <a class="btn" href="https://groups.google.com/g/probadores-68-segundos">Abrir el grupo</a>
+    <h3>Únete a la lista de probadores</h3>
+    <p>Aprieta “Unirse al grupo”. Es solo una lista de acceso de Google: no recibirás correos y nadie ve tu dirección.</p>
+    <a class="btn" href="https://groups.google.com/g/probadores-68-segundos">Abrir la lista</a>
   </div>
 </div>
 
@@ -92,15 +88,27 @@
   <div class="num">3</div>
   <div>
     <h3>Instala la app desde Google Play</h3>
-    <p>Descárgala como cualquier otra app y úsala durante 14 días.</p>
+    <p>Descárgala como cualquier otra app. ¡Listo!</p>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.cistudio.segundos68">Instalar 68 Segundos</a>
   </div>
+</div>
+
+<h2>Lo único que te pido</h2>
+<p>Antes de publicarla, Google Play pide que un grupo de personas la pruebe. Si te interesa la visualización o la ley de atracción, me ayudarías mucho:</p>
+<ul>
+  <li>Dejarla instalada <strong>14 días</strong> y usarla, aunque sea una sesión al día.</li>
+  <li>Si quieres, contarme qué te pareció. Cualquier comentario sirve.</li>
+</ul>
+<p class="note">Funciona en teléfonos Android con Google Play (no en iPhone).</p>
+
+<div class="card gift">
+  <strong>Tu regalo:</strong> al completar los 14 días, escríbeme y te regalo un código para la <strong>mejora completa</strong>: 60 escenas más, Mis escenas, seis respiraciones más, el Reto de 21 Días y metas de hasta 16 sesiones al día.
 </div>
 
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Cuesta algo?</strong> No. La prueba es gratis y no tienes que pagar nada.</p>
 <p><strong>¿Qué datos se guardan?</strong> La app guarda todo solo en tu teléfono y no recopila tus datos. Esta página tampoco recoge información. Lee la <a href="../privacidad/">política de privacidad</a>.</p>
-<p><strong>¿Puedo salirme?</strong> Sí, cuando quieras: desinstala la app y sal del grupo. Pero si llegas a los 14 días me ayudas muchísimo.</p>
+<p><strong>¿Puedo salirme?</strong> Sí, cuando quieras: desinstala la app y sal de la lista. Pero si llegas a los 14 días me ayudas muchísimo.</p>
 <p><strong>¿Tengo que dejar una reseña?</strong> No. El regalo es por probarla, no por calificarla.</p>
 <p><strong>¿Cómo pido mi código?</strong> Al día 14, escríbeme a <a href="mailto:cistudio.apps@gmail.com?subject=68%20Segundos%20-%20complet%C3%A9%20la%20prueba">cistudio.apps@gmail.com</a> desde el mismo Gmail con el que te uniste.</p>
 
@@ -109,5 +117,8 @@
   CI Studio · <a href="mailto:cistudio.apps@gmail.com">cistudio.apps@gmail.com</a>
 </footer>
 </main>
+<script>
+  if (/FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent)) document.getElementById('inapp').style.display = 'block';
+</script>
 </body>
 </html>
