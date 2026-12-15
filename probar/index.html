@@ -39,6 +39,9 @@
   .step h3 { margin: 2px 0 4px; font-size: 1.05rem; }
   .step p { margin: 0 0 10px; color: var(--muted); }
   .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600; padding: 10px 18px; border-radius: 999px; }
+  .tuto { text-align: center; margin: 16px 0 20px; }
+  .tuto p { margin: 0 0 10px; font-weight: 600; }
+  .tuto video { width: 100%; max-width: 260px; aspect-ratio: 9 / 16; border-radius: 16px; border: 1px solid var(--line); background: #F5EFE6; }
   .note { color: var(--muted); font-size: 0.95rem; }
   footer { margin-top: 3rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
 </style>
@@ -64,6 +67,13 @@
 
 <div class="card warn" id="inapp">
   <strong>Estás viendo esto dentro de Facebook o Instagram.</strong> Para que Google te reconozca, ábrela en Chrome: toca los <strong>tres puntos ⋮</strong> arriba a la derecha y elige <strong>“Abrir en Chrome”</strong> (o “Abrir en el navegador”).
+</div>
+
+<div class="tuto">
+  <p>Mira cómo se hace, en 1 minuto</p>
+  <video controls playsinline preload="none" poster="img/tutorial.jpg" aria-label="Video: cómo unirte a la prueba en 3 pasos">
+    <source src="tutorial.mp4" type="video/mp4">
+  </video>
 </div>
 
 <div class="card step">
