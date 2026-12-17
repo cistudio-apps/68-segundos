@@ -94,7 +94,7 @@
   <div class="num">2</div>
   <div>
     <h3>Acepta la invitación a la prueba</h3>
-    <p>Aprieta el botón azul. Puede decir “Conviértete en probador”, “Convertirse en verificador” o “Become a tester”. Quedas dentro cuando aparece “Eres un probador” o “You are a tester”. Si dice que no tienes acceso, espera unos minutos después del paso 1 y vuelve a abrirlo. <strong>No uses el enlace de descarga de esa página de Google</strong>: vuelve aquí y sigue con el paso 3.</p>
+    <p>Aprieta el botón azul. Puede decir “Conviértete en probador”, “Convertirse en verificador” o “Become a tester”. Quedas dentro cuando aparece “Eres un probador” o “You are a tester”. Si dice que no tienes acceso, espera unos minutos después del paso 1 y vuelve a abrirlo. <strong>No uses el enlace de descarga de esa página de Google</strong> (en el navegador puede decir que la app no existe): vuelve aquí y sigue con el paso 3.</p>
     <a class="btn" href="https://play.google.com/apps/testing/com.cistudio.segundos68">Unirme a la prueba</a>
   </div>
 </div>
@@ -104,7 +104,9 @@
   <div>
     <h3>Instala la app desde Google Play</h3>
     <p>Descárgala como cualquier otra app. Si Google Play te pide tu huella o tu contraseña, es su verificación de seguridad: la app es gratis y no se te cobra nada. ¡Listo!</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.cistudio.segundos68&amp;hl=es">Instalar 68 Segundos</a>
+    <a class="btn" id="instalar" href="https://play.google.com/store/apps/details?id=com.cistudio.segundos68&amp;hl=es">Instalar 68 Segundos</a>
+    <p style="margin-top:10px">Si se abre una página que dice que la app no existe, es porque el navegador no tiene tu sesión: inicia sesión con tu Gmail en el navegador y vuelve a tocar el botón, o pídeme el enlace por WhatsApp.</p>
+    <script>if(/Android/i.test(navigator.userAgent))document.getElementById("instalar").href="market://details?id=com.cistudio.segundos68";</script>
   </div>
 </div>
 
